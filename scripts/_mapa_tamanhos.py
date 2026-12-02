@@ -8,7 +8,7 @@ import os
 import re
 from collections import defaultdict
 
-BASE = r"G:/.shortcut-targets-by-id/18wGiptBKUmAmmkKHgdfu05TU4y_roWC1/BBDPRINT - BACKUP/BBDPRINT/App BBDPRiNT/PROJETOS/Projeto SER Sagi/projeto_SER_Sagi - Hermes"
+BASE = r"G:/Meu Drive/PROJETOS/Projeto SER Sagi/Código Site SER Sagi/projeto_SER_Sagi - Hermes"
 
 # Tailwind: altura em px
 H = {"h-32": 128, "h-40": 160, "h-44": 176, "h-48": 192, "h-56": 224, "h-64": 256}

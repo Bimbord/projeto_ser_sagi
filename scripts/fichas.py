@@ -40,7 +40,7 @@ import urllib.error
 # ----------------------------------------------------------------------------
 # Configuração
 # ----------------------------------------------------------------------------
-PASTA_MIDIAS = r"G:/Meu Drive/Instituto SER Sagi - PARA O SITE"
+PASTA_MIDIAS = r"G:/Meu Drive/PROJETOS/Projeto SER Sagi/Instituto SER Sagi - PARA O SITE"
 ARQ_CREDENCIAL = r"C:/Users/PRE-IMPRESSOR/R2/.supabase-sagi.env"
 
 # pasta da ficha -> (tabela do banco, categoria, seção das fotos)

@@ -96,7 +96,7 @@ python scripts/_sync_drive.py
 ## Convenções do projeto (não esquecer)
 
 - **Conteúdo ilustrativo/demonstrativo sempre marcado** com badge "Ilustrativo" ou "Imagem ilustrativa" (site não vai direto a fiscalizadores; conteúdo fictício é aceito a título de preenchimento da ideia, mas SEMPRE destacado)
-- **Pasta ativa de trabalho (desde 17/09):** `G:\.shortcut-targets-by-id\18wGiptBKUmAmmkKHgdfu05TU4y_roWC1\BBDPRINT - BACKUP\BBDPRINT\App BBDPRiNT\PROJETOS\Projeto SER Sagi\projeto_SER_Sagi - Hermes` (Google Drive — editar já é o backup). A `C:\Projetos Code\...` foi abandonada pelo Bimbord.
+- **Pasta ativa de trabalho (desde 17/09):** `G:\Meu Drive\PROJETOS\Projeto SER Sagi\Código Site SER Sagi\projeto_SER_Sagi - Hermes` (Google Drive — editar já é o backup). A `C:\Projetos Code\...` foi abandonada pelo Bimbord.
 - Dados oficiais (números, missão/visão/objetivo, 7% PF na Lei de Incentivo) vieram do PDF "APRESENTAÇÃO INSTITUTO SER SAGI.pdf"
 - **Grades/cards em HTML estático, NÃO via JS**: o Tailwind Play CDN não gera CSS para conteúdo injetado via JavaScript (cards ficam em coluna única). Os cards do Acervo e das Ações são estáticos; o JS (`renderArchive`) só sobrescreve quando a tabela `arquivo` tiver dados reais — e nesse caso usa a classe **`.archive-grid`** (CSS puro em `css/style.css`), NÃO utilitários Tailwind.
 - **Credenciais nunca vão para o repositório**: R2 fica em `C:\Users\PRE-IMPRESSOR\R2\.r2-sagi.env` (já no `.gitignore`); a anon key do Supabase é pública por design, mas a `service_role` **nunca** deve ser exposta

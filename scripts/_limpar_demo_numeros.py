@@ -13,8 +13,8 @@ import re
 import subprocess
 import sys
 
-BASE = r"G:/.shortcut-targets-by-id/18wGiptBKUmAmmkKHgdfu05TU4y_roWC1/BBDPRINT - BACKUP/BBDPRINT/App BBDPRiNT/PROJETOS/Projeto SER Sagi/projeto_SER_Sagi - Hermes"
-S = r"G:/Meu Drive/Instituto SER Sagi - PARA O SITE"
+BASE = r"G:/Meu Drive/PROJETOS/Projeto SER Sagi/Código Site SER Sagi/projeto_SER_Sagi - Hermes"
+S = r"G:/Meu Drive/PROJETOS/Projeto SER Sagi/Instituto SER Sagi - PARA O SITE"
 
 CHAVES_R2 = [
     "fotos/home-projeto-principal.png", "fotos/home-saude.png", "fotos/home-consultorio.png",

@@ -10,7 +10,7 @@ import os
 import re
 
 BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-PASTA_MIDIA = r"G:/Meu Drive/Instituto SER Sagi - PARA O SITE"
+PASTA_MIDIA = r"G:/Meu Drive/PROJETOS/Projeto SER Sagi/Instituto SER Sagi - PARA O SITE"
 html = open(os.path.join(BASE, "index.html"), encoding="utf-8").read()
 
 # pega cada <a class="home-stat" ...> ... </a>

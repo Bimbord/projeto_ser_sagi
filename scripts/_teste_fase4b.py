@@ -7,7 +7,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-BASE = r"G:/.shortcut-targets-by-id/18wGiptBKUmAmmkKHgdfu05TU4y_roWC1/BBDPRINT - BACKUP/BBDPRINT/App BBDPRiNT/PROJETOS/Projeto SER Sagi/projeto_SER_Sagi - Hermes"
+BASE = r"G:/Meu Drive/PROJETOS/Projeto SER Sagi/Código Site SER Sagi/projeto_SER_Sagi - Hermes"
 sys.path.insert(0, os.path.join(BASE, "scripts"))
 from publicar import SUPABASE_URL, SUPABASE_ANON_KEY  # noqa: E402
 

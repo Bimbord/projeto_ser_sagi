@@ -5,7 +5,7 @@ A pasta de trabalho do site saiu do `C:` e agora é a cópia no **Google Drive**
 ## 📁 Caminho da pasta de trabalho
 
 ```
-G:\.shortcut-targets-by-id\18wGiptBKUmAmmkKHgdfu05TU4y_roWC1\BBDPRINT - BACKUP\BBDPRINT\App BBDPRiNT\PROJETOS\Projeto SER Sagi\projeto_SER_Sagi - Hermes
+G:\Meu Drive\PROJETOS\Projeto SER Sagi\Código Site SER Sagi\projeto_SER_Sagi - Hermes
 ```
 
 ## 🎯 Por quê
@@ -16,7 +16,7 @@ G:\.shortcut-targets-by-id\18wGiptBKUmAmmkKHgdfu05TU4y_roWC1\BBDPRINT - BACKUP\B
 ## 🔄 Rotina de trabalho
 
 ```bash
-cd "G:\.shortcut-targets-by-id\18wGiptBKUmAmmkKHgdfu05TU4y_roWC1\BBDPRINT - BACKUP\BBDPRINT\App BBDPRiNT\PROJETOS\Projeto SER Sagi\projeto_SER_Sagi - Hermes"
+cd "G:\Meu Drive\PROJETOS\Projeto SER Sagi\Código Site SER Sagi\projeto_SER_Sagi - Hermes"
 # editar normalmente...
 git add -A && git commit -m "descrição" && git push
 ```

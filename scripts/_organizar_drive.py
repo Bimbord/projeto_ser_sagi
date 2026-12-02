@@ -13,7 +13,7 @@ O script:
 """
 import os
 
-S = r"G:/Meu Drive/Instituto SER Sagi - PARA O SITE"
+S = r"G:/Meu Drive/PROJETOS/Projeto SER Sagi/Instituto SER Sagi - PARA O SITE"
 
 ALVO = [
     # HOME (um componente por bloco da página)

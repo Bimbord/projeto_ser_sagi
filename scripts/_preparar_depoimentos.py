@@ -10,7 +10,7 @@ import os
 import shutil
 from PIL import Image
 
-BASE = r"G:\Meu Drive\Instituto SER Sagi - PARA O SITE\home\depoimentos"
+BASE = r"G:\Meu Drive\PROJETOS\Projeto SER Sagi\Instituto SER Sagi - PARA O SITE\home\depoimentos"
 ORIG = os.path.join(BASE, "_originais")
 
 # nome na pasta _originais  ->  nome que a ficha espera

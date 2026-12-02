@@ -13,7 +13,7 @@ import os
 import shutil
 from PIL import Image
 
-S = r"G:/Meu Drive/Instituto SER Sagi - PARA O SITE"
+S = r"G:/Meu Drive/PROJETOS/Projeto SER Sagi/Instituto SER Sagi - PARA O SITE"
 
 PARCEIROS = [
     ("sua-marca01.jpg", "grupo-atlantico.jpg"),

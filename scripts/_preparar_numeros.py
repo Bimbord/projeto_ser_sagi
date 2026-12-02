@@ -9,7 +9,7 @@ import os
 import shutil
 from PIL import Image
 
-BASE = r"G:\Meu Drive\Instituto SER Sagi - PARA O SITE\home\numeros"
+BASE = r"G:\Meu Drive\PROJETOS\Projeto SER Sagi\Instituto SER Sagi - PARA O SITE\home\numeros"
 BACKUP = os.path.join(BASE, "_originais", "_antigos")
 os.makedirs(BACKUP, exist_ok=True)
 

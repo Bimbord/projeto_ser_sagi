@@ -5,7 +5,7 @@ import shutil
 import hashlib
 from PIL import Image
 
-BASE = r"G:\Meu Drive\Instituto SER Sagi - PARA O SITE\home\parceiros"
+BASE = r"G:\Meu Drive\PROJETOS\Projeto SER Sagi\Instituto SER Sagi - PARA O SITE\home\parceiros"
 BACKUP = os.path.join(BASE, "_originais", "_antigos")
 LARGURA = 1000          # dobro do exibido (463 px) para tela retina
 os.makedirs(BACKUP, exist_ok=True)

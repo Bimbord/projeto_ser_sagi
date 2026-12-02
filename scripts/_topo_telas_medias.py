@@ -13,7 +13,7 @@ import glob
 import os
 import re
 
-BASE = r"G:/.shortcut-targets-by-id/18wGiptBKUmAmmkKHgdfu05TU4y_roWC1/BBDPRINT - BACKUP/BBDPRINT/App BBDPRiNT/PROJETOS/Projeto SER Sagi/projeto_SER_Sagi - Hermes"
+BASE = r"G:/Meu Drive/PROJETOS/Projeto SER Sagi/Código Site SER Sagi/projeto_SER_Sagi - Hermes"
 L = lambda p: os.path.join(BASE, p)  # noqa: E731
 
 # ---------- 1. HTML: classes de gancho + botões visíveis a partir de lg ----------

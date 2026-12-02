@@ -15,8 +15,8 @@ import struct
 import sys
 import zlib
 
-BASE = r"G:/.shortcut-targets-by-id/18wGiptBKUmAmmkKHgdfu05TU4y_roWC1/BBDPRINT - BACKUP/BBDPRINT/App BBDPRiNT/PROJETOS/Projeto SER Sagi/projeto_SER_Sagi - Hermes"
-S = r"G:/Meu Drive/Instituto SER Sagi - PARA O SITE/home/numeros"
+BASE = r"G:/Meu Drive/PROJETOS/Projeto SER Sagi/Código Site SER Sagi/projeto_SER_Sagi - Hermes"
+S = r"G:/Meu Drive/PROJETOS/Projeto SER Sagi/Instituto SER Sagi - PARA O SITE/home/numeros"
 
 # ---- 1. chaves do HTML ----
 html = open(os.path.join(BASE, "index.html"), encoding="utf-8").read()

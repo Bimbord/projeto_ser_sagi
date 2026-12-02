@@ -4,7 +4,7 @@ Suporte a PASTAS DE SECAO no servidor de midias.
 
 Regra nova:
   - Só sobem arquivos que estao DENTRO de uma subpasta de secao.
-    Ex.: G:/Meu Drive/Instituto SER Sagi - PARA O SITE/saude/carrossel/foto.jpg
+    Ex.: G:/Meu Drive/PROJETOS/Projeto SER Sagi/Instituto SER Sagi - PARA O SITE/saude/carrossel/foto.jpg
   - Arquivos soltos na raiz da categoria NAO sobem (viram "ignorados").
   - O nome da subpasta vira a coluna `secao` na tabela `arquivo`.
 
@@ -13,7 +13,7 @@ Cria:   docs/supabase-add-secao.sql
 """
 import os
 
-BASE = r"G:/.shortcut-targets-by-id/18wGiptBKUmAmmkKHgdfu05TU4y_roWC1/BBDPRINT - BACKUP/BBDPRINT/App BBDPRiNT/PROJETOS/Projeto SER Sagi/projeto_SER_Sagi - Hermes"
+BASE = r"G:/Meu Drive/PROJETOS/Projeto SER Sagi/Código Site SER Sagi/projeto_SER_Sagi - Hermes"
 
 # ============================================================
 # 1) publicar.py — aceita e grava a coluna `secao`

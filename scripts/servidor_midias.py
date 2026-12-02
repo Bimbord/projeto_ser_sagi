@@ -83,7 +83,7 @@ from publicar import (publicar_um, CATEGORIAS, EXT_SUPORTADAS, EXT_VIDEO,
                       load_env, ENV_PATH)
 
 # ---------- Configuracao ----------
-BASE = r"G:/Meu Drive/Instituto SER Sagi - PARA O SITE"
+BASE = r"G:/Meu Drive/PROJETOS/Projeto SER Sagi/Instituto SER Sagi - PARA O SITE"
 MANIFEST_PATH = os.path.join(BASE, "_publicados", "publicados.json")
 INFO_FILENAME = "_info.txt"
 LIMITE_GB_PADRAO = 1.0

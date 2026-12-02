@@ -2,7 +2,7 @@
 """Gera 3 PNGs ineditos para o teste da FASE 5 Parte B (hash novo no scanner)."""
 import os, zlib, struct
 
-S = r"G:/Meu Drive/Instituto SER Sagi - PARA O SITE"
+S = r"G:/Meu Drive/PROJETOS/Projeto SER Sagi/Instituto SER Sagi - PARA O SITE"
 
 
 def png_solido(w, h, cor):

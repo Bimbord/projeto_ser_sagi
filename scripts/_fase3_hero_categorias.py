@@ -14,7 +14,7 @@ A imagem de reserva e ilustrativa; quando houver fotos em
 """
 import os
 
-BASE = r"G:/.shortcut-targets-by-id/18wGiptBKUmAmmkKHgdfu05TU4y_roWC1/BBDPRINT - BACKUP/BBDPRINT/App BBDPRiNT/PROJETOS/Projeto SER Sagi/projeto_SER_Sagi - Hermes"
+BASE = r"G:/Meu Drive/PROJETOS/Projeto SER Sagi/Código Site SER Sagi/projeto_SER_Sagi - Hermes"
 
 CONFIG = {
     "esporte.html": ("Esporte", "sports,kids,team", "esporte"),

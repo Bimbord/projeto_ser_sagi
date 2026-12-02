@@ -20,8 +20,8 @@ import sys
 import unicodedata
 import urllib.request
 
-BASE = r"G:/.shortcut-targets-by-id/18wGiptBKUmAmmkKHgdfu05TU4y_roWC1/BBDPRINT - BACKUP/BBDPRINT/App BBDPRiNT/PROJETOS/Projeto SER Sagi/projeto_SER_Sagi - Hermes"
-S = r"G:/Meu Drive/Instituto SER Sagi - PARA O SITE"
+BASE = r"G:/Meu Drive/PROJETOS/Projeto SER Sagi/Código Site SER Sagi/projeto_SER_Sagi - Hermes"
+S = r"G:/Meu Drive/PROJETOS/Projeto SER Sagi/Instituto SER Sagi - PARA O SITE"
 PASTA = os.path.join(S, "home", "pilares")
 PUBLICADOS = os.path.join(S, "_publicados", "home")
 MANIFESTO = os.path.join(S, "_publicados", "publicados.json")
