@@ -556,3 +556,25 @@ um lado, mas a legenda é em outro lado"*.
   `google.com/maps/embed?pb=` redirecionada na barra de endereço **só funciona
   dentro de `<iframe>`** — se você abrir a URL direto no navegador aparece
   "The Google Maps Embed API must be used in an iframe" e parece erro.
+
+## Sessão 15 — 02/12 · Keep-alive do Supabase + domínio oficial
+
+### Keep-alive (corrige a pausa por inatividade)
+- O Supabase free tier pausa o projeto após ~7 dias sem atividade; ao pausar, o
+  subdomínio sai do DNS e o site fica sem fotos (home chegou a 15/17 imagens vazias).
+- Criado `.github/workflows/supabase-keepalive.yml`: a cada **2 dias** (cron
+  `0 9 */2 * *`) faz `GET /rest/v1/arquivo?select=id&limit=1` com a anon key lida
+  do próprio `js/main.js` (sem guardar segredo novo). Se a resposta não for 200,
+  o job falha e o GitHub manda e-mail.
+- O GitHub desliga cron de repo sem atividade por 60 dias → o workflow faz um
+  commit vazio no dia 1 de cada mês para manter o agendamento vivo.
+- Verificado: workflow `active` na API do GitHub; `select=id&limit=1` retorna 200.
+
+### Domínio
+- **`sersagi.org.br` já é do Instituto** (CNPJ 57.469.575/0001-75, admin Marco
+  Antônio Gomes Nogueira), pago até 2033, zona vazia no DNS do registro.br.
+  Não precisa comprar domínio.
+- Passo a passo e registros a colar: `docs/dominio-sersagi.md`.
+- **Não** criar o arquivo `CNAME` no repo antes do DNS estar no ar (quebraria o
+  github.io). Depois do DNS: CNAME → Custom domain → Enforce HTTPS → trocar as
+  URLs canônicas/OG/JSON-LD das páginas.
