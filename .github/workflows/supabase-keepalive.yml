@@ -1,0 +1,48 @@
+name: Supabase keep-alive
+
+# O Supabase free tier PAUSA o projeto apos ~7 dias sem atividade; quando pausa,
+# o subdominio sai do DNS e o site fica sem fotos. Este workflow faz uma consulta
+# barata no PostgREST a cada 2 dias para manter o projeto ativo.
+# Nao guarda chave: a anon key (publica por padrao) e lida do proprio js/main.js.
+
+on:
+  schedule:
+    - cron: '0 9 */2 * *'   # a cada 2 dias, 09:00 UTC (06:00 BRT)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Consultar o banco (mantem o projeto ativo)
+        run: |
+          set -uo pipefail
+          URL="https://icrasqxbxmqbnelmkrei.supabase.co"
+          KEY=$(grep -o "SUPABASE_ANON_KEY = '[^']*'" js/main.js | head -1 | sed "s/.*= '//;s/'//")
+          if [ -z "$KEY" ]; then echo "::error::nao achei a anon key em js/main.js"; exit 1; fi
+          code=$(curl -sS -m 30 -o /tmp/resp.json -w '%{http_code}' \
+            "$URL/rest/v1/arquivo?select=id&limit=1" \
+            -H "apikey: $KEY" -H "Authorization: Bearer $KEY")
+          echo "HTTP $code"
+          head -c 300 /tmp/resp.json; echo
+          if [ "$code" != "200" ]; then
+            echo "::error::Supabase respondeu $code - projeto provavelmente PAUSADO. Restaurar em https://supabase.com/dashboard"
+            exit 1
+          fi
+
+      # O GitHub desativa workflows agendados em repos sem atividade por 60 dias.
+      # Commit vazio no dia 1 de cada mes mantem o agendamento vivo.
+      - name: Manter o agendamento ativo (dia 1 de cada mes)
+        if: github.event_name == 'schedule'
+        run: |
+          set -euo pipefail
+          if [ "$(date -u +%d)" != "01" ]; then echo "hoje nao e dia 1, pulando"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --allow-empty -m "chore: keep-alive mensal do Supabase"
+          git push
